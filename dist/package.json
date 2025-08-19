@@ -1,0 +1,19 @@
+{
+  "name": "project_template_react",
+  "version": "0.0.1",
+  "scripts": {
+    "build": "rimraf dist && pnpm build:client && copy package.json dist && echo. > dist\\build.flag",
+    "build:client": "vite build"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "framer-motion": "^12.9.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "rimraf": "^5.0.0",
+    "vite": "^5.0.0"
+  }
+}
+
